@@ -343,6 +343,11 @@
       var saved = localStorage.getItem("su_lang");
       if (saved === "hi" || saved === "en") state.lang = saved;
     } catch (e) {}
+    // ?lang=en / ?lang=hi lets a link open in a chosen language (also useful to share).
+    try {
+      var q = new URLSearchParams(location.search).get("lang");
+      if (q === "hi" || q === "en") state.lang = q;
+    } catch (e) {}
     render();
     window.addEventListener("hashchange", render);
     fetch("posts.json", { cache: "no-cache" })
