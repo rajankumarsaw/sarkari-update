@@ -1,0 +1,69 @@
+# Daily update guide
+
+Every post on this site lives in one file: `posts.json`. Nothing else needs to change when you add an update. The page reads the JSON at load time.
+
+## The daily loop
+
+1. **Find what is new** on the official sources only:
+
+   | Source | Page |
+   | --- | --- |
+   | SSC | https://ssc.gov.in/ (Notice Board) |
+   | UPSC | https://upsc.gov.in/whats-new and https://upsc.gov.in/recruitment/recruitment-advertisement |
+   | BPSC | https://bpsc.bihar.gov.in/ |
+   | RRB | https://www.rrbcdg.gov.in/ (and the other RRB sites) |
+   | CSBC (Bihar Police) | https://csbc.bih.nic.in/ |
+   | India Post | https://www.indiapost.gov.in/ |
+   | BEU | https://beu-bih.ac.in/notification |
+
+2. **Read the notice itself** (the PDF). Never copy another jobs site's text, and never write a date, fee or vacancy number that is not in the official notice.
+
+3. **Write the post in your own words**, short. Hindi and English both, because the site has a language toggle. If a detail is not in the official notice, leave that field out instead of guessing.
+
+4. **Add the post** at the top of the `posts` array in `posts.json`. Use `add-post.mjs` if you prefer a template:
+
+   ```bash
+   node add-post.mjs --slug ssc-cgl-2026-notice --category jobs --org SSC
+   ```
+
+   It prints a ready-to-fill object. Paste it into the array.
+
+5. **Check the JSON** before committing:
+
+   ```bash
+   node validate.mjs
+   ```
+
+   It fails on a duplicate slug, a missing Hindi or English title, an unknown category, a bad date, or a link that is not `https://`.
+
+6. **Commit and deploy.** Vercel is connected to the GitHub repo, so a commit to `main` goes live on its own. If the deploy is manual:
+
+   ```bash
+   npx vercel@latest deploy --prod
+   ```
+
+7. **Verify live**: open the home page and the new post URL, and check that the post shows in its category and in search.
+
+## Post fields
+
+| Field | Required | Notes |
+| --- | --- | --- |
+| `id` | yes | Same as `slug` by convention. Unique. |
+| `slug` | yes | Lowercase letters, digits and `-`. Becomes `#/post/<slug>`. |
+| `category` | yes | `jobs`, `result`, `admit`, `admission`, `answerkey` or `syllabus`. |
+| `org` | yes | `SSC`, `UPSC`, `BPSC`, `RRB`, `CSBC`, `India Post`, `BEU` … |
+| `title.hi`, `title.en` | yes | The post headline in both languages. |
+| `summary.hi`, `summary.en` | yes | 2–3 short sentences: what happened and what a candidate should do. |
+| `posted` | yes | Date the post was added, `YYYY-MM-DD`. New posts show a "New" badge for 3 days. |
+| `notice_date` | no | Date printed on the official notice. |
+| `last_date` | no | Last date to apply, if the notice gives one. |
+| `dates`, `fee`, `age`, `vacancy` | no | Arrays of `{ "label_hi", "label_en", "value" }`. Rows render as a table; an empty array hides the section. |
+| `links` | yes | At least one. `{ "label": {"hi","en"}, "url", "official": true }`. |
+| `tags` | no | Extra search words. |
+
+## Rules that keep the site safe
+
+- Official links only (`*.gov.in`, `*.nic.in`, `ssc.gov.in`, `upsc.gov.in`, `beu-bih.ac.in`, …). No shortened links, no aggregator pages as the source.
+- One post per notice. Do not rewrite an old post to look new; add a new one and leave the old one as history.
+- If a notice is corrected or withdrawn, add a new post that says so and link the correction.
+- The footer says the site is independent. Keep that line.
