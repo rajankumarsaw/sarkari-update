@@ -1,0 +1,288 @@
+{
+  "meta": {
+    "updated": "2026-12-26",
+    "note": "One object per post. Add new posts at the top of the array. See docs/UPDATE-GUIDE.md."
+  },
+  "posts": [
+    {
+      "id": "upsc-advt-16-2026",
+      "slug": "upsc-advt-16-2026",
+      "category": "jobs",
+      "org": "UPSC",
+      "title": {
+        "hi": "UPSC ने Advertisement No. 16/2026 जारी किया, ऑनलाइन आवेदन खुले",
+        "en": "UPSC releases Advertisement No. 16/2026, online applications open"
+      },
+      "summary": {
+        "hi": "संघ लोक सेवा आयोग ने 24 दिसंबर 2026 को Advertisement No. 16/2026 अपलोड किया है और आवेदन लिंक चालू है। पद, योग्यता, फीस और आवेदन की आखिरी तारीख विज्ञापन में दी गई है, इसलिए आवेदन से पहले पूरा विज्ञापन पढ़ें।",
+        "en": "The Union Public Service Commission uploaded Advertisement No. 16/2026 on 24 December 2026 and the apply-online link is open. Posts, eligibility, fee and the closing date are in the advertisement, so read it in full before applying."
+      },
+      "posted": "2026-12-26",
+      "notice_date": "2026-12-24",
+      "dates": [
+        { "label_hi": "विज्ञापन अपलोड", "label_en": "Advertisement uploaded", "value": "24 Dec 2026" },
+        { "label_hi": "आवेदन", "label_en": "Application", "value": "Online, open" }
+      ],
+      "links": [
+        { "label": { "hi": "UPSC विज्ञापन पेज", "en": "UPSC advertisement page" }, "url": "https://upsc.gov.in/recruitment/recruitment-advertisement", "official": true },
+        { "label": { "hi": "UPSC आधिकारिक वेबसाइट", "en": "UPSC official website" }, "url": "https://upsc.gov.in/", "official": true }
+      ],
+      "tags": ["upsc", "advertisement", "central government", "apply online"]
+    },
+    {
+      "id": "bpsc-72nd-ccse",
+      "slug": "bpsc-72nd-ccse",
+      "category": "jobs",
+      "org": "BPSC",
+      "title": {
+        "hi": "BPSC: इंटीग्रेटेड 72वीं संयुक्त (प्रारंभिक) प्रतियोगी परीक्षा पर महत्वपूर्ण सूचना",
+        "en": "BPSC: important notice on the Integrated 72nd Combined (Preliminary) Competitive Examination"
+      },
+      "summary": {
+        "hi": "बिहार लोक सेवा आयोग ने इंटीग्रेटेड 72वीं संयुक्त (प्रारंभिक) प्रतियोगी परीक्षा को लेकर महत्वपूर्ण सूचना जारी की है। जो अभ्यर्थी इस परीक्षा के लिए तैयारी या आवेदन कर रहे हैं, वे आयोग की साइट पर नोटिस पढ़ें।",
+        "en": "The Bihar Public Service Commission has issued an important notice about the Integrated 72nd Combined (Preliminary) Competitive Examination. Candidates preparing for or applying to this exam should read the notice on the Commission's website."
+      },
+      "posted": "2026-12-26",
+      "links": [
+        { "label": { "hi": "BPSC आधिकारिक सूचना", "en": "BPSC official notice" }, "url": "https://bpsc.bihar.gov.in/", "official": true }
+      ],
+      "tags": ["bpsc", "72nd", "bihar", "combined competitive", "prelims"]
+    },
+    {
+      "id": "bpsc-advt-27-2026",
+      "slug": "bpsc-advt-27-2026",
+      "category": "jobs",
+      "org": "BPSC",
+      "title": {
+        "hi": "BPSC विज्ञापन 27/2026: पुरातत्व विभाग में Exploration & Excavation Officer समेत पद",
+        "en": "BPSC Advertisement 27/2026: Exploration & Excavation Officer and other posts in Art & Culture department"
+      },
+      "summary": {
+        "hi": "आयोग ने कला एवं संस्कृति विभाग के लिए Exploration & Excavation Officer / Assistant Director (Conservation) / Conservation Officer पदों पर विज्ञापन 27/2026 निकाला है। पदों की संख्या और योग्यता विज्ञापन में देखें।",
+        "en": "The Commission has issued Advertisement 27/2026 for Exploration & Excavation Officer, Assistant Director (Conservation) and Conservation Officer posts under the Art, Culture and Youth department. Check the advertisement for post counts and eligibility."
+      },
+      "posted": "2026-12-26",
+      "links": [
+        { "label": { "hi": "BPSC विज्ञापन", "en": "BPSC advertisement" }, "url": "https://bpsc.bihar.gov.in/", "official": true }
+      ],
+      "tags": ["bpsc", "bihar", "art and culture", "conservation officer"]
+    },
+    {
+      "id": "ssc-delhi-police-2025-final",
+      "slug": "ssc-delhi-police-2025-final",
+      "category": "result",
+      "org": "SSC",
+      "title": {
+        "hi": "SSC दिल्ली पुलिस कांस्टेबल (एग्जीक्यूटिव) 2025 का फाइनल रिजल्ट घोषित",
+        "en": "SSC declares final result of Delhi Police Constable (Executive) 2025"
+      },
+      "summary": {
+        "hi": "कर्मचारी चयन आयोग ने 21 दिसंबर 2026 को दिल्ली पुलिस में कांस्टेबल (एग्जीक्यूटिव) पुरुष और महिला पदों का फाइनल रिजल्ट घोषित किया। 23 दिसंबर को इस रिजल्ट से जुड़ी एक स्पष्टीकरण सूचना भी जारी हुई है।",
+        "en": "The Staff Selection Commission declared the final result for Constable (Executive) male and female posts in Delhi Police on 21 December 2026. A clarification notice about this result was issued on 23 December."
+      },
+      "posted": "2026-12-26",
+      "notice_date": "2026-12-21",
+      "dates": [
+        { "label_hi": "फाइनल रिजल्ट", "label_en": "Final result", "value": "21 Dec 2026" },
+        { "label_hi": "स्पष्टीकरण सूचना", "label_en": "Clarification notice", "value": "23 Dec 2026" }
+      ],
+      "links": [
+        { "label": { "hi": "SSC नोटिस बोर्ड", "en": "SSC notice board" }, "url": "https://ssc.gov.in/", "official": true }
+      ],
+      "tags": ["ssc", "delhi police", "constable", "final result"]
+    },
+    {
+      "id": "ssc-steno-2026-cbt-result",
+      "slug": "ssc-steno-2026-cbt-result",
+      "category": "result",
+      "org": "SSC",
+      "title": {
+        "hi": "SSC स्टेनोग्राफर ग्रेड C और D 2026: CBT रिजल्ट, स्किल टेस्ट के लिए अभ्यर्थी चुने गए",
+        "en": "SSC Stenographer Grade C and D 2026: CBT result, candidates shortlisted for skill test"
+      },
+      "summary": {
+        "hi": "आयोग ने 23 दिसंबर 2026 को स्टेनोग्राफर ग्रेड C और D परीक्षा 2026 के कंप्यूटर आधारित परीक्षा का रिजल्ट घोषित किया और स्टेनोग्राफी स्किल टेस्ट के लिए अभ्यर्थी चुने।",
+        "en": "On 23 December 2026 the Commission declared the Computer Based Examination result of the Stenographer Grade C and D Examination 2026 and shortlisted candidates for the stenography skill test."
+      },
+      "posted": "2026-12-26",
+      "notice_date": "2026-12-23",
+      "dates": [
+        { "label_hi": "CBT रिजल्ट", "label_en": "CBT result", "value": "23 Dec 2026" },
+        { "label_hi": "अगला चरण", "label_en": "Next stage", "value": "Skill test in stenography" }
+      ],
+      "links": [
+        { "label": { "hi": "SSC नोटिस बोर्ड", "en": "SSC notice board" }, "url": "https://ssc.gov.in/", "official": true }
+      ],
+      "tags": ["ssc", "stenographer", "skill test", "result"]
+    },
+    {
+      "id": "ssc-mts-2025-frta",
+      "slug": "ssc-mts-2025-frta",
+      "category": "result",
+      "org": "SSC",
+      "title": {
+        "hi": "SSC MTS और हवलदार 2025: पहली बार टेंटेटिव आवंटन (FRTA) घोषित",
+        "en": "SSC MTS and Havaldar 2025: first round of tentative allocation (FRTA) declared"
+      },
+      "summary": {
+        "hi": "मल्टी-टास्किंग स्टाफ (नॉन-टेक्निकल) और हवलदार (CBIC एवं CBN) परीक्षा 2025 का पहला दौर का टेंटेटिव आवंटन 18 दिसंबर 2026 को घोषित हुआ। चुने गए अभ्यर्थियों को आयोग की सूचना के अनुसार आगे की प्रक्रिया पूरी करनी है।",
+        "en": "The first round of tentative allocation for the Multi-Tasking (Non-Technical) Staff and Havaldar (CBIC and CBN) Examination 2025 was declared on 18 December 2026. Shortlisted candidates must complete the next steps as the Commission's notice describes."
+      },
+      "posted": "2026-12-26",
+      "notice_date": "2026-12-18",
+      "dates": [
+        { "label_hi": "FRTA घोषित", "label_en": "FRTA declared", "value": "18 Dec 2026" }
+      ],
+      "links": [
+        { "label": { "hi": "SSC नोटिस बोर्ड", "en": "SSC notice board" }, "url": "https://ssc.gov.in/", "official": true }
+      ],
+      "tags": ["ssc", "mts", "havaldar", "allocation", "result"]
+    },
+    {
+      "id": "ssc-gd-2026-dme-dv",
+      "slug": "ssc-gd-2026-dme-dv",
+      "category": "admit",
+      "org": "SSC",
+      "title": {
+        "hi": "SSC कांस्टेबल GD 2026: DME और डॉक्यूमेंट वेरिफिकेशन के लिए अभ्यर्थी तय",
+        "en": "SSC Constable GD 2026: candidates shortlisted for DME and document verification"
+      },
+      "summary": {
+        "hi": "CAPF, SSF और असम राइफल्स में कांस्टेबल GD भर्ती 2026 के लिए आयोग ने 24 दिसंबर 2026 को डिटेल्ड मेडिकल एग्जामिनेशन (DME) और डॉक्यूमेंट वेरिफिकेशन (DV) के लिए अभ्यर्थियों की सूची जारी की।",
+        "en": "For the Constable GD recruitment 2026 in CAPFs, SSF and Assam Rifles, the Commission released on 24 December 2026 the list of candidates shortlisted for the Detailed Medical Examination (DME) and Document Verification (DV)."
+      },
+      "posted": "2026-12-26",
+      "notice_date": "2026-12-24",
+      "dates": [
+        { "label_hi": "शॉर्टलिस्ट सूचना", "label_en": "Shortlist notice", "value": "24 Dec 2026" },
+        { "label_hi": "अगला चरण", "label_en": "Next stage", "value": "DME / DV" }
+      ],
+      "links": [
+        { "label": { "hi": "SSC नोटिस बोर्ड", "en": "SSC notice board" }, "url": "https://ssc.gov.in/", "official": true }
+      ],
+      "tags": ["ssc", "constable gd", "capf", "dme", "document verification"]
+    },
+    {
+      "id": "ssc-mts-2025-identity-verification",
+      "slug": "ssc-mts-2025-identity-verification",
+      "category": "admit",
+      "org": "SSC",
+      "title": {
+        "hi": "SSC MTS 2025: FRTA में चुने अभ्यर्थियों की आइडेंटिटी वेरिफिकेशन के लिए सूचना",
+        "en": "SSC MTS 2025: identity verification notice for candidates shortlisted in FRTA"
+      },
+      "summary": {
+        "hi": "24 दिसंबर 2026 को आयोग ने MTS और हवलदार परीक्षा 2025 के FRTA में चुने गए अभ्यर्थियों की आइडेंटिटी वेरिफिकेशन (IV) पर सूचना जारी की। तारीख और ज़रूरी दस्तावेज़ सूचना में दिए गए हैं।",
+        "en": "On 24 December 2026 the Commission issued a notice on Identity Verification (IV) for candidates shortlisted in the FRTA of the MTS and Havaldar Examination 2025. Dates and required documents are in the notice."
+      },
+      "posted": "2026-12-26",
+      "notice_date": "2026-12-24",
+      "links": [
+        { "label": { "hi": "SSC नोटिस बोर्ड", "en": "SSC notice board" }, "url": "https://ssc.gov.in/", "official": true }
+      ],
+      "tags": ["ssc", "mts", "identity verification", "havaldar"]
+    },
+    {
+      "id": "bpsc-dso-final-result",
+      "slug": "bpsc-dso-final-result",
+      "category": "result",
+      "org": "BPSC",
+      "title": {
+        "hi": "BPSC जिला सांख्यिकी पदाधिकारी / सहायक निदेशक परीक्षा का फाइनल रिजल्ट",
+        "en": "BPSC final result of District Statistical Officer / Assistant Director examination"
+      },
+      "summary": {
+        "hi": "बिहार लोक सेवा आयोग ने जिला सांख्यिकी पदाधिकारी / सहायक निदेशक प्रतियोगी परीक्षा (विज्ञापन 38/2025) का फाइनल रिजल्ट जारी किया है। साथ ही अभियोजन पदाधिकारी (प्रारंभिक) और अनुसंधान पदाधिकारी (प्रारंभिक) के रिजल्ट भी आयोग की साइट पर हैं।",
+        "en": "The Bihar Public Service Commission has released the final result of the District Statistical Officer / Assistant Director Competitive Examination (Advertisement 38/2025). Results of the Prosecution Officer (Preliminary) and Research Officer (Preliminary) examinations are also on the Commission's site."
+      },
+      "posted": "2026-12-26",
+      "links": [
+        { "label": { "hi": "BPSC रिजल्ट", "en": "BPSC results" }, "url": "https://bpsc.bihar.gov.in/", "official": true }
+      ],
+      "tags": ["bpsc", "bihar", "statistical officer", "final result"]
+    },
+    {
+      "id": "beu-merit-list-toppers",
+      "slug": "beu-merit-list-toppers",
+      "category": "admission",
+      "org": "BEU",
+      "title": {
+        "hi": "BEU: B.Tech, M.Tech और MBA टॉपर्स की प्रोविजनल मेरिट लिस्ट जारी",
+        "en": "BEU: provisional merit lists for B.Tech, M.Tech and MBA toppers released"
+      },
+      "summary": {
+        "hi": "बिहार इंजीनियरिंग यूनिवर्सिटी ने B.Tech 2022-26, M.Tech 2024-26 और MBA 2023-25 बैच के टॉपर्स की प्रोविजनल मेरिट लिस्ट 14 और 15 दिसंबर 2026 को जारी की। आपत्ति दर्ज करने की आखिरी तारीख 22 दिसंबर 2026 शाम 4 बजे थी।",
+        "en": "Bihar Engineering University released provisional merit lists for toppers of B.Tech 2022-26, M.Tech 2024-26 and MBA 2023-25 batches on 14 and 15 December 2026. The deadline to raise objections was 22 December 2026, 4 PM."
+      },
+      "posted": "2026-12-26",
+      "notice_date": "2026-12-15",
+      "dates": [
+        { "label_hi": "B.Tech 2022-26 मेरिट लिस्ट", "label_en": "B.Tech 2022-26 merit list", "value": "14 Dec 2026" },
+        { "label_hi": "M.Tech 2024-26 मेरिट लिस्ट", "label_en": "M.Tech 2024-26 merit list", "value": "15 Dec 2026" },
+        { "label_hi": "आपत्ति की आखिरी तारीख", "label_en": "Objection deadline", "value": "22 Dec 2026, 4 PM" }
+      ],
+      "links": [
+        { "label": { "hi": "BEU नोटिफिकेशन", "en": "BEU notifications" }, "url": "https://beu-bih.ac.in/notification", "official": true }
+      ],
+      "tags": ["beu", "bihar engineering university", "merit list", "toppers", "admission"]
+    },
+    {
+      "id": "beu-registration-2026-30",
+      "slug": "beu-registration-2026-30",
+      "category": "admission",
+      "org": "BEU",
+      "title": {
+        "hi": "BEU: 2026-30 बैच के छात्रों के लिए रजिस्ट्रेशन फॉर्म",
+        "en": "BEU: registration form for Batch 2026-30 students"
+      },
+      "summary": {
+        "hi": "बिहार इंजीनियरिंग यूनिवर्सिटी ने 17 नवंबर 2026 को 2026-30 बैच के छात्रों के लिए रजिस्ट्रेशन फॉर्म जारी किया। इसी दिन 2025-29 LE अभ्यर्थियों का रजिस्ट्रेशन फॉर्म भी जारी हुआ और सेमेस्टर की रिवाइज्ड एकेडमिक शेड्यूल भी।",
+        "en": "Bihar Engineering University issued the registration form for Batch 2026-30 students on 17 November 2026. The registration form for 2025-29 LE candidates and the revised semester academic schedules were issued the same day."
+      },
+      "posted": "2026-12-26",
+      "notice_date": "2026-11-17",
+      "links": [
+        { "label": { "hi": "BEU नोटिफिकेशन", "en": "BEU notifications" }, "url": "https://beu-bih.ac.in/notification", "official": true }
+      ],
+      "tags": ["beu", "registration", "batch 2026-30", "academic schedule"]
+    },
+    {
+      "id": "upsc-answer-keys",
+      "slug": "upsc-answer-keys",
+      "category": "answerkey",
+      "org": "UPSC",
+      "title": {
+        "hi": "UPSC आंसर की, कट-ऑफ और पुराने पेपर — एक ही पेज पर",
+        "en": "UPSC answer keys, cut-off marks and previous papers in one place"
+      },
+      "summary": {
+        "hi": "UPSC की साइट पर पिछली परीक्षाओं का पेज है जहाँ हर परीक्षा के प्रश्न पत्र, आंसर की, कट-ऑफ मार्क्स और नोटिस मिलते हैं। इंजीनियरिंग सर्विसेज 2026, IES/ISS 2026, CDS (I) 2027 जैसी परीक्षाओं के लिंक इस पेज पर हैं।",
+        "en": "UPSC's site has a previous-exam page that holds question papers, answer keys, cut-off marks and notices for each exam. It lists exams including Engineering Services 2026, IES/ISS 2026 and CDS (I) 2027."
+      },
+      "posted": "2026-12-26",
+      "links": [
+        { "label": { "hi": "UPSC पिछली परीक्षाएँ", "en": "UPSC previous exams" }, "url": "https://upsc.gov.in/examinations/answer-keys", "official": true }
+      ],
+      "tags": ["upsc", "answer key", "cut off", "question paper"]
+    },
+    {
+      "id": "ssc-exam-details-syllabus",
+      "slug": "ssc-exam-details-syllabus",
+      "category": "syllabus",
+      "org": "SSC",
+      "title": {
+        "hi": "SSC परीक्षाओं का पैटर्न और सिलेबस — आधिकारिक पेज",
+        "en": "SSC exam pattern and syllabus — official pages"
+      },
+      "summary": {
+        "hi": "SSC की साइट पर हर परीक्षा (CGL, CHSL, MTS, JE, Steno, SI) का अपना पेज है जिसमें परीक्षा का उद्देश्य, चरण और ज़रूरी जानकारी है। पैटर्न और सिलेबस हर परीक्षा की आधिकारिक सूचना में दिया जाता है, इसलिए वहीं से पढ़ें।",
+        "en": "SSC's site has a page for each exam (CGL, CHSL, MTS, JE, Steno, SI) with its purpose, stages and key details. The pattern and syllabus are given in each exam's official notice, so read them there."
+      },
+      "posted": "2026-12-26",
+      "links": [
+        { "label": { "hi": "SSC परीक्षा पेज", "en": "SSC exam pages" }, "url": "https://ssc.gov.in/", "official": true }
+      ],
+      "tags": ["ssc", "syllabus", "exam pattern", "cgl", "chsl", "mts"]
+    }
+  ]
+}
