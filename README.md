@@ -10,21 +10,25 @@ A small, fast website for government job, result, admit card, admission, answer 
 ## Run it locally
 
 ```bash
-cd sarkari-update
-python3 -m http.server 8080
+node validate.mjs      # check posts.json
+node build.mjs         # write dist/
+python3 -m http.server 8080 -d dist
 # open http://localhost:8080
 ```
 
-Any static file server works. The site only needs `index.html`, `app.js`, `config.js`, `styles.css` and `posts.json`.
+`build.mjs` writes plain HTML for every page: Hindi at `/`, English under `/en/`, one file per post (`/post/<slug>.html`), one per category, plus `sitemap.xml` and `robots.txt`. Nothing renders only in JavaScript, so search engines and WhatsApp/link previews see the post.
 
 ## Files
 
 ```
-index.html       page shell
 config.js        site name, tagline, owner line — the only place to rename the site
 app.js           router, rendering, Hindi/English strings
 styles.css       design
 posts.json       all posts
+build.mjs        turns posts.json into static pages in dist/
+search.js        search page filter (the only JavaScript the site needs)
+og.png           image used by link previews
+.github/workflows/deploy.yml   builds and publishes dist/ to GitHub Pages
 UPDATE-GUIDE.md  how a new post is added each day
 validate.mjs     JSON check before committing
 add-post.mjs     prints a new post template
@@ -35,7 +39,7 @@ add-post.mjs     prints a new post template
 1. Read the official notice.
 2. Add one object to the top of `posts` in `posts.json` (or run `node add-post.mjs` for a template).
 3. `node validate.mjs`
-4. Commit. Vercel deploys `main` automatically.
+4. Commit. The GitHub Action builds and publishes the site automatically.
 
 The full checklist, including which official sites to watch, is in `UPDATE-GUIDE.md`.
 
