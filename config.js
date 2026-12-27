@@ -11,5 +11,7 @@ window.SITE_CONFIG = {
   ownerUrl: "https://rajankumarsaw.github.io/portfolio/",
   contactEmail: "",
   defaultLang: "hi",          // "hi" or "en"
-  postsPerPage: 12
+  postsPerPage: 12,
+  // Used for canonical links, Open Graph tags and sitemap.xml
+  baseUrl: "https://rajankumarsaw.github.io/sarkari-update"
 };
