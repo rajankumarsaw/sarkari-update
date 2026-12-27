@@ -1,6 +1,6 @@
 # Daily update guide
 
-Every post on this site lives in one file: `posts.json`. Nothing else needs to change when you add an update. The page reads the JSON at load time.
+Every post on this site lives in one file: `posts.json`. A build step turns that file into plain HTML pages, so you never edit page files by hand.
 
 ## The daily loop
 
@@ -36,20 +36,24 @@ Every post on this site lives in one file: `posts.json`. Nothing else needs to c
 
    It fails on a duplicate slug, a missing Hindi or English title, an unknown category, a bad date, or a link that is not `https://`.
 
-6. **Commit and deploy.** Vercel is connected to the GitHub repo, so a commit to `main` goes live on its own. If the deploy is manual:
+6. **Build the pages.** The site ships as real HTML files, so a build step turns `posts.json` into pages:
 
    ```bash
-   npx vercel@latest deploy --prod
+   node build.mjs
    ```
 
-7. **Verify live**: open the home page and the new post URL, and check that the post shows in its category and in search.
+   It writes `dist/`: the Hindi site at `/`, English under `/en/`, one page per post (`/post/<slug>.html`), one page per category, `sitemap.xml` and `robots.txt`. Each page carries its own title, meta description and Open Graph tags.
+
+7. **Commit and deploy.** Commit `posts.json` (and any page files you built). A GitHub Action (`.github/workflows/deploy.yml`) runs the validator and the build, then publishes `dist/` to GitHub Pages, so the commit goes live in about a minute. You can also push the built `dist/` yourself if the Action is unavailable.
+
+8. **Verify live**: open the home page and `/post/<slug>.html`, and check the post shows in its category. Confirm the HTML itself contains the post (a plain `curl` of the URL must show the title), not only after JavaScript runs.
 
 ## Post fields
 
 | Field | Required | Notes |
 | --- | --- | --- |
 | `id` | yes | Same as `slug` by convention. Unique. |
-| `slug` | yes | Lowercase letters, digits and `-`. Becomes `#/post/<slug>`. |
+| `slug` | yes | Lowercase letters, digits and `-`. Becomes `/post/<slug>.html` (and `/en/post/<slug>.html`). |
 | `category` | yes | `jobs`, `result`, `admit`, `admission`, `answerkey` or `syllabus`. |
 | `org` | yes | `SSC`, `UPSC`, `BPSC`, `RRB`, `CSBC`, `India Post`, `BEU` … |
 | `title.hi`, `title.en` | yes | The post headline in both languages. |
