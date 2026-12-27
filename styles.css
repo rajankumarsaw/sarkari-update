@@ -90,6 +90,13 @@ main.wrap { flex: 1 0 auto; padding-top: 18px; padding-bottom: 40px; }
 }
 .lang-toggle button[aria-pressed="true"] { background: var(--primary); color: #fff; }
 
+.lang-link {
+  display: inline-flex; align-items: center; padding: 7px 12px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--bg); font-size: 13px; font-weight: 600;
+  color: var(--primary); text-decoration: none; white-space: nowrap;
+}
+.lang-link:hover { background: var(--primary-soft); text-decoration: none; }
+
 .cat-nav { border-top: 1px solid var(--line); background: #fff; }
 .cat-nav ul {
   display: flex; gap: 6px; overflow-x: auto; margin: 0 auto; padding: 8px 12px;
