@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-26",
-    "note": "One object per post. Add new posts at the top of the array. See docs/UPDATE-GUIDE.md."
+    "updated": "2026-12-27",
+    "note": "One object per post. Add new posts at the top of the array. See UPDATE-GUIDE.md."
   },
   "posts": [
     {
@@ -20,14 +20,41 @@
       "posted": "2026-12-26",
       "notice_date": "2026-12-24",
       "dates": [
-        { "label_hi": "विज्ञापन अपलोड", "label_en": "Advertisement uploaded", "value": "24 Dec 2026" },
-        { "label_hi": "आवेदन", "label_en": "Application", "value": "Online, open" }
+        {
+          "label_hi": "विज्ञापन अपलोड",
+          "label_en": "Advertisement uploaded",
+          "value": "24 Dec 2026"
+        },
+        {
+          "label_hi": "आवेदन",
+          "label_en": "Application",
+          "value": "Online, open"
+        }
       ],
       "links": [
-        { "label": { "hi": "UPSC विज्ञापन पेज", "en": "UPSC advertisement page" }, "url": "https://upsc.gov.in/recruitment/recruitment-advertisement", "official": true },
-        { "label": { "hi": "UPSC आधिकारिक वेबसाइट", "en": "UPSC official website" }, "url": "https://upsc.gov.in/", "official": true }
+        {
+          "label": {
+            "hi": "UPSC विज्ञापन पेज",
+            "en": "UPSC advertisement page"
+          },
+          "url": "https://upsc.gov.in/recruitment/recruitment-advertisement",
+          "official": true
+        },
+        {
+          "label": {
+            "hi": "UPSC आधिकारिक वेबसाइट",
+            "en": "UPSC official website"
+          },
+          "url": "https://upsc.gov.in/",
+          "official": true
+        }
       ],
-      "tags": ["upsc", "advertisement", "central government", "apply online"]
+      "tags": [
+        "upsc",
+        "advertisement",
+        "central government",
+        "apply online"
+      ]
     },
     {
       "id": "bpsc-72nd-ccse",
@@ -44,9 +71,22 @@
       },
       "posted": "2026-12-26",
       "links": [
-        { "label": { "hi": "BPSC आधिकारिक सूचना", "en": "BPSC official notice" }, "url": "https://bpsc.bihar.gov.in/", "official": true }
+        {
+          "label": {
+            "hi": "BPSC आधिकारिक सूचना",
+            "en": "BPSC official notice"
+          },
+          "url": "https://bpsc.bihar.gov.in/",
+          "official": true
+        }
       ],
-      "tags": ["bpsc", "72nd", "bihar", "combined competitive", "prelims"]
+      "tags": [
+        "bpsc",
+        "72nd",
+        "bihar",
+        "combined competitive",
+        "prelims"
+      ]
     },
     {
       "id": "bpsc-advt-27-2026",
@@ -63,9 +103,21 @@
       },
       "posted": "2026-12-26",
       "links": [
-        { "label": { "hi": "BPSC विज्ञापन", "en": "BPSC advertisement" }, "url": "https://bpsc.bihar.gov.in/", "official": true }
+        {
+          "label": {
+            "hi": "BPSC विज्ञापन",
+            "en": "BPSC advertisement"
+          },
+          "url": "https://bpsc.bihar.gov.in/",
+          "official": true
+        }
       ],
-      "tags": ["bpsc", "bihar", "art and culture", "conservation officer"]
+      "tags": [
+        "bpsc",
+        "bihar",
+        "art and culture",
+        "conservation officer"
+      ]
     },
     {
       "id": "ssc-delhi-police-2025-final",
@@ -83,13 +135,33 @@
       "posted": "2026-12-26",
       "notice_date": "2026-12-21",
       "dates": [
-        { "label_hi": "फाइनल रिजल्ट", "label_en": "Final result", "value": "21 Dec 2026" },
-        { "label_hi": "स्पष्टीकरण सूचना", "label_en": "Clarification notice", "value": "23 Dec 2026" }
+        {
+          "label_hi": "फाइनल रिजल्ट",
+          "label_en": "Final result",
+          "value": "21 Dec 2026"
+        },
+        {
+          "label_hi": "स्पष्टीकरण सूचना",
+          "label_en": "Clarification notice",
+          "value": "23 Dec 2026"
+        }
       ],
       "links": [
-        { "label": { "hi": "SSC नोटिस बोर्ड", "en": "SSC notice board" }, "url": "https://ssc.gov.in/", "official": true }
+        {
+          "label": {
+            "hi": "SSC नोटिस बोर्ड",
+            "en": "SSC notice board"
+          },
+          "url": "https://ssc.gov.in/",
+          "official": true
+        }
       ],
-      "tags": ["ssc", "delhi police", "constable", "final result"]
+      "tags": [
+        "ssc",
+        "delhi police",
+        "constable",
+        "final result"
+      ]
     },
     {
       "id": "ssc-steno-2026-cbt-result",
@@ -107,13 +179,33 @@
       "posted": "2026-12-26",
       "notice_date": "2026-12-23",
       "dates": [
-        { "label_hi": "CBT रिजल्ट", "label_en": "CBT result", "value": "23 Dec 2026" },
-        { "label_hi": "अगला चरण", "label_en": "Next stage", "value": "Skill test in stenography" }
+        {
+          "label_hi": "CBT रिजल्ट",
+          "label_en": "CBT result",
+          "value": "23 Dec 2026"
+        },
+        {
+          "label_hi": "अगला चरण",
+          "label_en": "Next stage",
+          "value": "Skill test in stenography"
+        }
       ],
       "links": [
-        { "label": { "hi": "SSC नोटिस बोर्ड", "en": "SSC notice board" }, "url": "https://ssc.gov.in/", "official": true }
+        {
+          "label": {
+            "hi": "SSC नोटिस बोर्ड",
+            "en": "SSC notice board"
+          },
+          "url": "https://ssc.gov.in/",
+          "official": true
+        }
       ],
-      "tags": ["ssc", "stenographer", "skill test", "result"]
+      "tags": [
+        "ssc",
+        "stenographer",
+        "skill test",
+        "result"
+      ]
     },
     {
       "id": "ssc-mts-2025-frta",
@@ -131,12 +223,29 @@
       "posted": "2026-12-26",
       "notice_date": "2026-12-18",
       "dates": [
-        { "label_hi": "FRTA घोषित", "label_en": "FRTA declared", "value": "18 Dec 2026" }
+        {
+          "label_hi": "FRTA घोषित",
+          "label_en": "FRTA declared",
+          "value": "18 Dec 2026"
+        }
       ],
       "links": [
-        { "label": { "hi": "SSC नोटिस बोर्ड", "en": "SSC notice board" }, "url": "https://ssc.gov.in/", "official": true }
+        {
+          "label": {
+            "hi": "SSC नोटिस बोर्ड",
+            "en": "SSC notice board"
+          },
+          "url": "https://ssc.gov.in/",
+          "official": true
+        }
       ],
-      "tags": ["ssc", "mts", "havaldar", "allocation", "result"]
+      "tags": [
+        "ssc",
+        "mts",
+        "havaldar",
+        "allocation",
+        "result"
+      ]
     },
     {
       "id": "ssc-gd-2026-dme-dv",
@@ -154,13 +263,34 @@
       "posted": "2026-12-26",
       "notice_date": "2026-12-24",
       "dates": [
-        { "label_hi": "शॉर्टलिस्ट सूचना", "label_en": "Shortlist notice", "value": "24 Dec 2026" },
-        { "label_hi": "अगला चरण", "label_en": "Next stage", "value": "DME / DV" }
+        {
+          "label_hi": "शॉर्टलिस्ट सूचना",
+          "label_en": "Shortlist notice",
+          "value": "24 Dec 2026"
+        },
+        {
+          "label_hi": "अगला चरण",
+          "label_en": "Next stage",
+          "value": "DME / DV"
+        }
       ],
       "links": [
-        { "label": { "hi": "SSC नोटिस बोर्ड", "en": "SSC notice board" }, "url": "https://ssc.gov.in/", "official": true }
+        {
+          "label": {
+            "hi": "SSC नोटिस बोर्ड",
+            "en": "SSC notice board"
+          },
+          "url": "https://ssc.gov.in/",
+          "official": true
+        }
       ],
-      "tags": ["ssc", "constable gd", "capf", "dme", "document verification"]
+      "tags": [
+        "ssc",
+        "constable gd",
+        "capf",
+        "dme",
+        "document verification"
+      ]
     },
     {
       "id": "ssc-mts-2025-identity-verification",
@@ -178,9 +308,21 @@
       "posted": "2026-12-26",
       "notice_date": "2026-12-24",
       "links": [
-        { "label": { "hi": "SSC नोटिस बोर्ड", "en": "SSC notice board" }, "url": "https://ssc.gov.in/", "official": true }
+        {
+          "label": {
+            "hi": "SSC नोटिस बोर्ड",
+            "en": "SSC notice board"
+          },
+          "url": "https://ssc.gov.in/",
+          "official": true
+        }
       ],
-      "tags": ["ssc", "mts", "identity verification", "havaldar"]
+      "tags": [
+        "ssc",
+        "mts",
+        "identity verification",
+        "havaldar"
+      ]
     },
     {
       "id": "bpsc-dso-final-result",
@@ -197,9 +339,21 @@
       },
       "posted": "2026-12-26",
       "links": [
-        { "label": { "hi": "BPSC रिजल्ट", "en": "BPSC results" }, "url": "https://bpsc.bihar.gov.in/", "official": true }
+        {
+          "label": {
+            "hi": "BPSC रिजल्ट",
+            "en": "BPSC results"
+          },
+          "url": "https://bpsc.bihar.gov.in/",
+          "official": true
+        }
       ],
-      "tags": ["bpsc", "bihar", "statistical officer", "final result"]
+      "tags": [
+        "bpsc",
+        "bihar",
+        "statistical officer",
+        "final result"
+      ]
     },
     {
       "id": "beu-merit-list-toppers",
@@ -217,14 +371,39 @@
       "posted": "2026-12-26",
       "notice_date": "2026-12-15",
       "dates": [
-        { "label_hi": "B.Tech 2022-26 मेरिट लिस्ट", "label_en": "B.Tech 2022-26 merit list", "value": "14 Dec 2026" },
-        { "label_hi": "M.Tech 2024-26 मेरिट लिस्ट", "label_en": "M.Tech 2024-26 merit list", "value": "15 Dec 2026" },
-        { "label_hi": "आपत्ति की आखिरी तारीख", "label_en": "Objection deadline", "value": "22 Dec 2026, 4 PM" }
+        {
+          "label_hi": "B.Tech 2022-26 मेरिट लिस्ट",
+          "label_en": "B.Tech 2022-26 merit list",
+          "value": "14 Dec 2026"
+        },
+        {
+          "label_hi": "M.Tech 2024-26 मेरिट लिस्ट",
+          "label_en": "M.Tech 2024-26 merit list",
+          "value": "15 Dec 2026"
+        },
+        {
+          "label_hi": "आपत्ति की आखिरी तारीख",
+          "label_en": "Objection deadline",
+          "value": "22 Dec 2026, 4 PM"
+        }
       ],
       "links": [
-        { "label": { "hi": "BEU नोटिफिकेशन", "en": "BEU notifications" }, "url": "https://beu-bih.ac.in/notification", "official": true }
+        {
+          "label": {
+            "hi": "BEU नोटिफिकेशन",
+            "en": "BEU notifications"
+          },
+          "url": "https://beu-bih.ac.in/notification",
+          "official": true
+        }
       ],
-      "tags": ["beu", "bihar engineering university", "merit list", "toppers", "admission"]
+      "tags": [
+        "beu",
+        "bihar engineering university",
+        "merit list",
+        "toppers",
+        "admission"
+      ]
     },
     {
       "id": "beu-registration-2026-30",
@@ -242,9 +421,21 @@
       "posted": "2026-12-26",
       "notice_date": "2026-11-17",
       "links": [
-        { "label": { "hi": "BEU नोटिफिकेशन", "en": "BEU notifications" }, "url": "https://beu-bih.ac.in/notification", "official": true }
+        {
+          "label": {
+            "hi": "BEU नोटिफिकेशन",
+            "en": "BEU notifications"
+          },
+          "url": "https://beu-bih.ac.in/notification",
+          "official": true
+        }
       ],
-      "tags": ["beu", "registration", "batch 2026-30", "academic schedule"]
+      "tags": [
+        "beu",
+        "registration",
+        "batch 2026-30",
+        "academic schedule"
+      ]
     },
     {
       "id": "upsc-answer-keys",
@@ -261,9 +452,21 @@
       },
       "posted": "2026-12-26",
       "links": [
-        { "label": { "hi": "UPSC पिछली परीक्षाएँ", "en": "UPSC previous exams" }, "url": "https://upsc.gov.in/examinations/answer-keys", "official": true }
+        {
+          "label": {
+            "hi": "UPSC पिछली परीक्षाएँ",
+            "en": "UPSC previous exams"
+          },
+          "url": "https://upsc.gov.in/examinations/answer-keys",
+          "official": true
+        }
       ],
-      "tags": ["upsc", "answer key", "cut off", "question paper"]
+      "tags": [
+        "upsc",
+        "answer key",
+        "cut off",
+        "question paper"
+      ]
     },
     {
       "id": "ssc-exam-details-syllabus",
@@ -280,9 +483,23 @@
       },
       "posted": "2026-12-26",
       "links": [
-        { "label": { "hi": "SSC परीक्षा पेज", "en": "SSC exam pages" }, "url": "https://ssc.gov.in/", "official": true }
+        {
+          "label": {
+            "hi": "SSC परीक्षा पेज",
+            "en": "SSC exam pages"
+          },
+          "url": "https://ssc.gov.in/",
+          "official": true
+        }
       ],
-      "tags": ["ssc", "syllabus", "exam pattern", "cgl", "chsl", "mts"]
+      "tags": [
+        "ssc",
+        "syllabus",
+        "exam pattern",
+        "cgl",
+        "chsl",
+        "mts"
+      ]
     }
   ]
 }
