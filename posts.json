@@ -1,9 +1,99 @@
 {
   "meta": {
-    "updated": "2026-12-27",
+    "updated": "2026-12-29",
     "note": "One object per post. Add new posts at the top of the array. See UPDATE-GUIDE.md."
   },
   "posts": [
+    {
+      "id": "ssc-cht-2026-paper1-answer-key",
+      "slug": "ssc-cht-2026-paper1-answer-key",
+      "category": "answerkey",
+      "org": "SSC",
+      "title": {
+        "hi": "SSC CHT 2026: पेपर-I की फाइनल आंसर की, मार्क्स और रिस्पॉन्स शीट जारी",
+        "en": "SSC CHT 2026: final answer keys, marks and response sheets for Paper-I released"
+      },
+      "summary": {
+        "hi": "कर्मचारी चयन आयोग ने 28 दिसंबर 2026 को कंबाइंड हिंदी ट्रांसलेटर्स एग्जामिनेशन 2026 के पेपर-I के मार्क्स, फाइनल आंसर की और अभ्यर्थियों की रिस्पॉन्स शीट अपलोड की। अभ्यर्थी अपना स्कोर और अपने जवाब देख सकते हैं।",
+        "en": "On 28 December 2026 the Staff Selection Commission uploaded the marks, final answer keys and candidates' response sheets for Paper-I of the Combined Hindi Translators Examination 2026. Candidates can check their score and the answers they marked."
+      },
+      "posted": "2026-12-29",
+      "notice_date": "2026-12-28",
+      "dates": [
+        {
+          "label_hi": "सूचना तिथि",
+          "label_en": "Notice date",
+          "value": "28 Dec 2026"
+        },
+        {
+          "label_hi": "परीक्षा",
+          "label_en": "Examination",
+          "value": "CHT 2026, Paper-I"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "hi": "SSC नोटिस बोर्ड",
+            "en": "SSC notice board"
+          },
+          "url": "https://ssc.gov.in/",
+          "official": true
+        }
+      ],
+      "tags": [
+        "ssc",
+        "cht",
+        "hindi translator",
+        "answer key",
+        "response sheet",
+        "marks"
+      ]
+    },
+    {
+      "id": "ssc-selection-posts-phase14-corrigendum",
+      "slug": "ssc-selection-posts-phase14-corrigendum",
+      "category": "jobs",
+      "org": "SSC",
+      "title": {
+        "hi": "SSC सेलेक्शन पोस्ट्स फेज-14/2026 पर करिजेंडम जारी",
+        "en": "SSC issues corrigendum for Selection Posts Phase-XIV/2026"
+      },
+      "summary": {
+        "hi": "आयोग ने 28 दिसंबर 2026 को Phase-XIV/2026 Selection Posts के संबंध में करिजेंडम जारी किया है। जो अभ्यर्थी इन पदों के लिए आवेदन कर रहे हैं या कर चुके हैं, वे करिजेंडम जरूर पढ़ें - इसमें सूचना से जुड़ा संशोधन है।",
+        "en": "The Commission issued a corrigendum on 28 December 2026 for Selection Posts Phase-XIV/2026. Candidates applying, or who have already applied, should read it, because it carries a correction to the earlier notice."
+      },
+      "posted": "2026-12-29",
+      "notice_date": "2026-12-28",
+      "dates": [
+        {
+          "label_hi": "सूचना तिथि",
+          "label_en": "Notice date",
+          "value": "28 Dec 2026"
+        },
+        {
+          "label_hi": "भर्ती",
+          "label_en": "Recruitment",
+          "value": "Selection Posts, Phase-XIV/2026"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "hi": "SSC नोटिस बोर्ड",
+            "en": "SSC notice board"
+          },
+          "url": "https://ssc.gov.in/",
+          "official": true
+        }
+      ],
+      "tags": [
+        "ssc",
+        "selection posts",
+        "phase xiv",
+        "corrigendum"
+      ]
+    },
     {
       "id": "upsc-advt-16-2026",
       "slug": "upsc-advt-16-2026",
