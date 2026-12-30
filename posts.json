@@ -1,9 +1,131 @@
 {
   "meta": {
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "note": "One object per post. Add new posts at the top of the array. See UPDATE-GUIDE.md."
   },
   "posts": [
+    {
+      "id": "ssc-cht-2026-paper2-exam-date",
+      "slug": "ssc-cht-2026-paper2-exam-date",
+      "category": "admit",
+      "org": "SSC",
+      "title": {
+        "hi": "SSC CHT 2026: पेपर-II परीक्षा की तारीख का नोटिस जारी",
+        "en": "SSC CHT 2026: notice on the Paper-II exam date released"
+      },
+      "summary": {
+        "hi": "कर्मचारी चयन आयोग ने 29 दिसंबर 2026 को कंबाइंड हिंदी ट्रांसलेटर्स एग्जामिनेशन 2026 के पेपर-II की परीक्षा तारीख वाला महत्वपूर्ण नोटिस जारी किया। पेपर-I की फाइनल आंसर की और मार्क्स 28 दिसंबर को अपलोड हो चुके हैं।",
+        "en": "On 29 December 2026 the Staff Selection Commission issued an important notice with the date of the Paper-II exam for the Combined Hindi Translators Examination 2026. Paper-I marks and final answer keys were uploaded on 28 December."
+      },
+      "posted": "2026-12-30",
+      "notice_date": "2026-12-29",
+      "dates": [
+        {
+          "label_hi": "सूचना तिथि",
+          "label_en": "Notice date",
+          "value": "29 Dec 2026"
+        },
+        {
+          "label_hi": "परीक्षा",
+          "label_en": "Examination",
+          "value": "CHT 2026, Paper-II"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "hi": "SSC नोटिस बोर्ड",
+            "en": "SSC notice board"
+          },
+          "url": "https://ssc.gov.in/",
+          "official": true
+        }
+      ],
+      "tags": [
+        "ssc",
+        "cht",
+        "paper ii",
+        "exam date",
+        "hindi translator"
+      ]
+    },
+    {
+      "id": "bpsc-tre-4-aedo-exam-dates",
+      "slug": "bpsc-tre-4-aedo-exam-dates",
+      "category": "admit",
+      "org": "BPSC",
+      "title": {
+        "hi": "BPSC: TRE 4.0 (विज्ञापन 15/2026) और AEDO (विज्ञापन 16/2026) की परीक्षा तिथियों में बदलाव",
+        "en": "BPSC: revised exam dates for TRE 4.0 (Advt 15/2026) and AEDO (Advt 16/2026)"
+      },
+      "summary": {
+        "hi": "बिहार लोक सेवा आयोग ने विज्ञापन 15/2026 (TRE 4.0) और विज्ञापन 16/2026 (AEDO) की परीक्षा तिथियों में बदलाव की सूचना जारी की है। नई तारीखें आयोग की साइट पर नोटिस में दी गई हैं, इसलिए यात्रा या तैयारी की योजना नोटिस देखकर बनाएं।",
+        "en": "The Bihar Public Service Commission has issued a notice with updated examination dates for Advertisement 15/2026 (TRE 4.0) and Advertisement 16/2026 (AEDO). The new dates are in the notice on the Commission's site, so check it before planning travel or preparation."
+      },
+      "posted": "2026-12-30",
+      "dates": [
+        {
+          "label_hi": "विज्ञापन",
+          "label_en": "Advertisements",
+          "value": "15/2026 (TRE 4.0), 16/2026 (AEDO)"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "hi": "BPSC आधिकारिक सूचना",
+            "en": "BPSC official notice"
+          },
+          "url": "https://bpsc.bihar.gov.in/",
+          "official": true
+        }
+      ],
+      "tags": [
+        "bpsc",
+        "bihar",
+        "tre 4.0",
+        "aedo",
+        "exam date"
+      ]
+    },
+    {
+      "id": "upsc-cds-1-2026-ota-final-result",
+      "slug": "upsc-cds-1-2026-ota-final-result",
+      "category": "result",
+      "org": "UPSC",
+      "title": {
+        "hi": "UPSC: CDS (I) 2026 का फाइनल रिजल्ट (OTA) घोषित",
+        "en": "UPSC declares final result of CDS (I) 2026 for OTA"
+      },
+      "summary": {
+        "hi": "संघ लोक सेवा आयोग ने कंबाइंड डिफेंस सर्विसेज एग्जामिनेशन (I) 2026 के ऑफिसर्स ट्रेनिंग अकादमी (OTA) वाले हिस्से का फाइनल रिजल्ट घोषित किया है। रिजल्ट आयोग की साइट पर देखा जा सकता है।",
+        "en": "The Union Public Service Commission has declared the final result of the Combined Defence Services Examination (I) 2026 for the Officers Training Academy (OTA) entries. The result is available on the Commission's site."
+      },
+      "posted": "2026-12-30",
+      "dates": [
+        {
+          "label_hi": "परीक्षा",
+          "label_en": "Examination",
+          "value": "CDS (I) 2026"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "hi": "UPSC आधिकारिक वेबसाइट",
+            "en": "UPSC official website"
+          },
+          "url": "https://upsc.gov.in/whats-new",
+          "official": true
+        }
+      ],
+      "tags": [
+        "upsc",
+        "cds",
+        "ota",
+        "final result"
+      ]
+    },
     {
       "id": "ssc-cht-2026-paper1-answer-key",
       "slug": "ssc-cht-2026-paper1-answer-key",
