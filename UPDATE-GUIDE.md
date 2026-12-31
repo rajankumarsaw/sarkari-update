@@ -13,8 +13,10 @@ Every post on this site lives in one file: `posts.json`. A build step turns that
    | BPSC | https://bpsc.bihar.gov.in/ |
    | RRB | https://www.rrbcdg.gov.in/ (and the other RRB sites) |
    | CSBC (Bihar Police) | https://csbc.bih.nic.in/ |
-   | India Post | https://www.indiapost.gov.in/ |
+   | Employment News (official government weekly) | https://www.employmentnews.gov.in/ (Job Highlights lists posts, counts and last dates) |
    | BEU | https://beu-bih.ac.in/notification |
+
+   India Post's own recruitment page (`indiapost.gov.in/Recruitments`) returns 404, so India Post vacancies are picked up from Employment News instead.
 
 2. **Read the notice itself** (the PDF). Never copy another jobs site's text, and never write a date, fee or vacancy number that is not in the official notice.
 
