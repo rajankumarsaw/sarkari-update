@@ -1,9 +1,240 @@
 {
   "meta": {
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "note": "One object per post. Add new posts at the top of the array. See UPDATE-GUIDE.md."
   },
   "posts": [
+    {
+      "id": "ippb-assistant-manager-2026",
+      "slug": "ippb-assistant-manager-2026",
+      "category": "jobs",
+      "org": "India Post Payments Bank (IPPB)",
+      "title": {
+        "hi": "इंडिया पोस्ट पेमेंट्स बैंक में असिस्टेंट मैनेजर (स्केल-I) समेत 285 पद",
+        "en": "India Post Payments Bank: 285 posts including Assistant Manager (Scale-I)"
+      },
+      "summary": {
+        "hi": "सरकारी रोजगार साप्ताहिक एम्प्लॉयमेंट न्यूज़ के मुताबिक इंडिया पोस्ट पेमेंट्स बैंक (डाक विभाग, संचार मंत्रालय) में असिस्टेंट मैनेजर (स्केल-I) और जूनियर एसोसिएट (नो स्केल) समेत 285 पदों पर भर्ती है। आवेदन की आखिरी तारीख 10 जनवरी 2027 है।",
+        "en": "According to the official Employment News weekly, India Post Payments Bank (Department of Posts, Ministry of Communications) is recruiting for 285 posts including Assistant Manager (Scale-I) and Junior Associate (No Scale). The last date to apply is 10 January 2027."
+      },
+      "posted": "2026-12-31",
+      "last_date": "2027-01-10",
+      "dates": [
+        {
+          "label_hi": "आवेदन की आखिरी तारीख",
+          "label_en": "Last date to apply",
+          "value": "2027-01-10"
+        }
+      ],
+      "vacancy": [
+        {
+          "label_hi": "कुल पद",
+          "label_en": "Total posts",
+          "value": "285"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "hi": "एम्प्लॉयमेंट न्यूज़ (आधिकारिक)",
+            "en": "Employment News (official)"
+          },
+          "url": "https://www.employmentnews.gov.in/",
+          "official": true
+        }
+      ],
+      "tags": [
+        "ippb",
+        "india post",
+        "assistant manager",
+        "bank job",
+        "285 posts"
+      ]
+    },
+    {
+      "id": "income-tax-stenographer-2026",
+      "slug": "income-tax-stenographer-2026",
+      "category": "jobs",
+      "org": "Income Tax Department",
+      "title": {
+        "hi": "इनकम टैक्स विभाग में स्टेनोग्राफर ग्रेड-I समेत 151 पद",
+        "en": "Income Tax Department: 151 posts including Stenographer Grade-I"
+      },
+      "summary": {
+        "hi": "प्रिंसिपल चीफ कमिश्नर ऑफ इनकम टैक्स के कार्यालय में स्टेनोग्राफर ग्रेड-I समेत 151 पदों पर भर्ती है - यह जानकारी एम्प्लॉयमेंट न्यूज़ के Job Highlights में दी गई है। आवेदन की आखिरी तारीख 15 जनवरी 2027 है।",
+        "en": "The office of the Principal Chief Commissioner of Income Tax has 151 posts including Stenographer Grade-I, as listed in the Job Highlights of Employment News. The last date to apply is 15 January 2027."
+      },
+      "posted": "2026-12-31",
+      "last_date": "2027-01-15",
+      "dates": [
+        {
+          "label_hi": "आवेदन की आखिरी तारीख",
+          "label_en": "Last date to apply",
+          "value": "2027-01-15"
+        }
+      ],
+      "vacancy": [
+        {
+          "label_hi": "कुल पद",
+          "label_en": "Total posts",
+          "value": "151"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "hi": "एम्प्लॉयमेंट न्यूज़ (आधिकारिक)",
+            "en": "Employment News (official)"
+          },
+          "url": "https://www.employmentnews.gov.in/",
+          "official": true
+        }
+      ],
+      "tags": [
+        "income tax",
+        "stenographer",
+        "central government",
+        "151 posts"
+      ]
+    },
+    {
+      "id": "esic-insurance-medical-officer-2026",
+      "slug": "esic-insurance-medical-officer-2026",
+      "category": "jobs",
+      "org": "ESIC",
+      "title": {
+        "hi": "ESIC में इंश्योरेंस मेडिकल ऑफिसर ग्रेड-II के 871 पद",
+        "en": "ESIC: 871 posts of Insurance Medical Officer Grade-II"
+      },
+      "summary": {
+        "hi": "कर्मचारी राज्य बीमा निगम (ESIC), श्रम एवं रोजगार मंत्रालय में इंश्योरेंस मेडिकल ऑफिसर ग्रेड-II के 871 पदों पर भर्ती है - एम्प्लॉयमेंट न्यूज़ के Job Highlights के मुताबिक। आवेदन की आखिरी तारीख 1 फरवरी 2027 है।",
+        "en": "The Employees' State Insurance Corporation (ESIC), Ministry of Labour and Employment, has 871 posts of Insurance Medical Officer Grade-II, according to the Job Highlights of Employment News. The last date to apply is 1 February 2027."
+      },
+      "posted": "2026-12-31",
+      "last_date": "2027-02-01",
+      "dates": [
+        {
+          "label_hi": "आवेदन की आखिरी तारीख",
+          "label_en": "Last date to apply",
+          "value": "2027-02-01"
+        }
+      ],
+      "vacancy": [
+        {
+          "label_hi": "कुल पद",
+          "label_en": "Total posts",
+          "value": "871"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "hi": "एम्प्लॉयमेंट न्यूज़ (आधिकारिक)",
+            "en": "Employment News (official)"
+          },
+          "url": "https://www.employmentnews.gov.in/",
+          "official": true
+        }
+      ],
+      "tags": [
+        "esic",
+        "medical officer",
+        "doctor job",
+        "871 posts"
+      ]
+    },
+    {
+      "id": "mazagon-dock-apprentice-2026",
+      "slug": "mazagon-dock-apprentice-2026",
+      "category": "jobs",
+      "org": "Mazagon Dock Shipbuilders",
+      "title": {
+        "hi": "मझगांव डॉक शिपबिल्डर्स में अप्रेंटिसशिप ट्रेनिंग के 200 पद",
+        "en": "Mazagon Dock Shipbuilders: 200 Apprenticeship Training posts"
+      },
+      "summary": {
+        "hi": "मझगांव डॉक शिपबिल्डर्स लिमिटेड में अप्रेंटिसशिप ट्रेनिंग के 200 पदों पर भर्ती है - एम्प्लॉयमेंट न्यूज़ के Job Highlights के मुताबिक। आवेदन की आखिरी तारीख 6 जनवरी 2027 है, इसलिए जल्दी करें।",
+        "en": "Mazagon Dock Shipbuilders Limited has 200 Apprenticeship Training posts, as listed in the Job Highlights of Employment News. The last date to apply is 6 January 2027, so apply early."
+      },
+      "posted": "2026-12-31",
+      "last_date": "2027-01-06",
+      "dates": [
+        {
+          "label_hi": "आवेदन की आखिरी तारीख",
+          "label_en": "Last date to apply",
+          "value": "2027-01-06"
+        }
+      ],
+      "vacancy": [
+        {
+          "label_hi": "कुल पद",
+          "label_en": "Total posts",
+          "value": "200"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "hi": "एम्प्लॉयमेंट न्यूज़ (आधिकारिक)",
+            "en": "Employment News (official)"
+          },
+          "url": "https://www.employmentnews.gov.in/",
+          "official": true
+        }
+      ],
+      "tags": [
+        "mazagon dock",
+        "apprentice",
+        "iti",
+        "200 posts"
+      ]
+    },
+    {
+      "id": "dge-young-professionals-2026",
+      "slug": "dge-young-professionals-2026",
+      "category": "jobs",
+      "org": "Directorate General of Employment (DGE)",
+      "title": {
+        "hi": "रोजगार महानिदेशालय (DGE) में यंग प्रोफेशनल्स के 140 पद",
+        "en": "Directorate General of Employment (DGE): 140 Young Professionals posts"
+      },
+      "summary": {
+        "hi": "श्रम एवं रोजगार मंत्रालय के रोजगार महानिदेशालय (DGE) में यंग प्रोफेशनल्स के 140 पदों पर भर्ती है - एम्प्लॉयमेंट न्यूज़ के Job Highlights के मुताबिक। आवेदन की आखिरी तारीख 25 जनवरी 2027 है।",
+        "en": "The Directorate General of Employment (DGE), Ministry of Labour and Employment, has 140 Young Professionals posts, according to the Job Highlights of Employment News. The last date to apply is 25 January 2027."
+      },
+      "posted": "2026-12-31",
+      "last_date": "2027-01-25",
+      "dates": [
+        {
+          "label_hi": "आवेदन की आखिरी तारीख",
+          "label_en": "Last date to apply",
+          "value": "2027-01-25"
+        }
+      ],
+      "vacancy": [
+        {
+          "label_hi": "कुल पद",
+          "label_en": "Total posts",
+          "value": "140"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "hi": "एम्प्लॉयमेंट न्यूज़ (आधिकारिक)",
+            "en": "Employment News (official)"
+          },
+          "url": "https://www.employmentnews.gov.in/",
+          "official": true
+        }
+      ],
+      "tags": [
+        "dge",
+        "young professionals",
+        "ministry of labour",
+        "140 posts"
+      ]
+    },
     {
       "id": "ssc-cht-2026-paper2-exam-date",
       "slug": "ssc-cht-2026-paper2-exam-date",
