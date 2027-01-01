@@ -1,9 +1,55 @@
 {
   "meta": {
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "note": "One object per post. Add new posts at the top of the array. See UPDATE-GUIDE.md."
   },
   "posts": [
+    {
+      "id": "ssc-aso-ldce-2025-final-result",
+      "slug": "ssc-aso-ldce-2025-final-result",
+      "category": "result",
+      "org": "SSC",
+      "title": {
+        "hi": "SSC ASO/असिस्टेंट ग्रेड LDCE 2025 का फाइनल रिजल्ट घोषित",
+        "en": "SSC declares final result of ASO/Assistant Grade LDCE 2025"
+      },
+      "summary": {
+        "hi": "कर्मचारी चयन आयोग ने 31 दिसंबर 2026 को असिस्टेंट सेक्शन ऑफिसर/असिस्टेंट ग्रेड लिमिटेड डिपार्टमेंटल कॉम्पिटेटिव एग्जामिनेशन 2025 का फाइनल रिजल्ट घोषित किया। उसी दिन आयोग ने इस परीक्षा के नोटिस से जुड़ा एक महत्वपूर्ण नोटिस भी जारी किया, इसलिए दोनों सूचनाएं साथ में पढ़ें।",
+        "en": "On 31 December 2026 the Staff Selection Commission declared the final result of the Assistant Section Officer/Assistant Grade Limited Departmental Competitive Examination 2025. The Commission also issued an important notice about that exam's notice the same day, so read both together."
+      },
+      "posted": "2027-01-01",
+      "notice_date": "2026-12-31",
+      "dates": [
+        {
+          "label_hi": "सूचना तिथि",
+          "label_en": "Notice date",
+          "value": "31 Dec 2026"
+        },
+        {
+          "label_hi": "परीक्षा",
+          "label_en": "Examination",
+          "value": "ASO / Assistant Grade LDCE 2025"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "hi": "SSC नोटिस बोर्ड",
+            "en": "SSC notice board"
+          },
+          "url": "https://ssc.gov.in/",
+          "official": true
+        }
+      ],
+      "tags": [
+        "ssc",
+        "aso",
+        "assistant grade",
+        "ldce",
+        "departmental",
+        "final result"
+      ]
+    },
     {
       "id": "ippb-assistant-manager-2026",
       "slug": "ippb-assistant-manager-2026",
