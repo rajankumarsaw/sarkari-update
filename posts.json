@@ -1,9 +1,136 @@
 {
   "meta": {
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "note": "One object per post. Add new posts at the top of the array. See UPDATE-GUIDE.md."
   },
   "posts": [
+    {
+      "id": "upsc-cgs-2027-prelims-admit-card",
+      "slug": "upsc-cgs-2027-prelims-admit-card",
+      "category": "admit",
+      "org": "UPSC",
+      "title": {
+        "hi": "UPSC: कंबाइंड जियो-साइंटिस्ट (प्रारंभिक) 2027 का ई-एडमिट कार्ड जारी",
+        "en": "UPSC: e-Admit Card released for Combined Geo-Scientist (Preliminary) 2027"
+      },
+      "summary": {
+        "hi": "संघ लोक सेवा आयोग ने कंबाइंड जियो-साइंटिस्ट (प्रारंभिक) परीक्षा 2027 का ई-एडमिट कार्ड जारी कर दिया है। जिन अभ्यर्थियों ने इस परीक्षा के लिए आवेदन किया है, वे आयोग की साइट से कार्ड डाउनलोड कर सकते हैं और परीक्षा की तारीख व केंद्र जांच सकते हैं।",
+        "en": "The Union Public Service Commission has released the e-Admit Card for the Combined Geo-Scientist (Preliminary) Examination 2027. Candidates who applied can download it from the Commission's site and check their exam date and centre."
+      },
+      "posted": "2027-01-02",
+      "dates": [
+        {
+          "label_hi": "परीक्षा",
+          "label_en": "Examination",
+          "value": "Combined Geo-Scientist (Preliminary) 2027"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "hi": "UPSC आधिकारिक वेबसाइट",
+            "en": "UPSC official website"
+          },
+          "url": "https://upsc.gov.in/whats-new",
+          "official": true
+        }
+      ],
+      "tags": [
+        "upsc",
+        "geo scientist",
+        "admit card",
+        "2027"
+      ]
+    },
+    {
+      "id": "ssc-selection-posts-jla-vacancy-revision",
+      "slug": "ssc-selection-posts-jla-vacancy-revision",
+      "category": "jobs",
+      "org": "SSC",
+      "title": {
+        "hi": "SSC: सेलेक्शन पोस्ट्स में जूनियर लीगल असिस्टेंट के पदों की संख्या बदली",
+        "en": "SSC: vacancies revised for Junior Legal Assistant in Selection Posts"
+      },
+      "summary": {
+        "hi": "आयोग ने 1 जनवरी 2027 को करिजेंडम जारी कर सेलेक्शन पोस्ट्स के तहत जूनियर लीगल असिस्टेंट (पोस्ट कोड NR11526) के पदों की संख्या में बदलाव किया है। जो अभ्यर्थी इस पोस्ट के लिए आवेदन कर रहे हैं, वे नई संख्या करिजेंडम में देखें।",
+        "en": "On 1 January 2027 the Commission issued a corrigendum revising the number of vacancies for Junior Legal Assistant (Post Code NR11526) under Selection Posts. Candidates applying for this post should check the revised count in the corrigendum."
+      },
+      "posted": "2027-01-02",
+      "notice_date": "2027-01-01",
+      "dates": [
+        {
+          "label_hi": "सूचना तिथि",
+          "label_en": "Notice date",
+          "value": "1 Jan 2027"
+        },
+        {
+          "label_hi": "पद",
+          "label_en": "Post",
+          "value": "Junior Legal Assistant (NR11526)"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "hi": "SSC नोटिस बोर्ड",
+            "en": "SSC notice board"
+          },
+          "url": "https://ssc.gov.in/",
+          "official": true
+        }
+      ],
+      "tags": [
+        "ssc",
+        "selection posts",
+        "junior legal assistant",
+        "corrigendum",
+        "vacancy"
+      ]
+    },
+    {
+      "id": "ssc-selection-posts-canteen-attendant-cancelled",
+      "slug": "ssc-selection-posts-canteen-attendant-cancelled",
+      "category": "jobs",
+      "org": "SSC",
+      "title": {
+        "hi": "SSC: कैंटीन अटेंडेंट और असिस्टेंट हलवाई-कम-कुक के पद रद्द",
+        "en": "SSC: Canteen Attendant and Assistant Halwai-cum-Cook posts cancelled"
+      },
+      "summary": {
+        "hi": "आयोग ने 1 जनवरी 2027 को कैंसिलेशन नोटिस जारी करके कैंटीन अटेंडेंट (पोस्ट कोड NR10926) और असिस्टेंट हलवाई-कम-कुक के पद रद्द कर दिए हैं। जिन अभ्यर्थियों ने इन पदों के लिए आवेदन किया था, वे नोटिस पढ़ें।",
+        "en": "On 1 January 2027 the Commission issued a cancellation notice for the posts of Canteen Attendant (Post Code NR10926) and Assistant Halwai-cum-Cook. Candidates who applied for these posts should read the notice."
+      },
+      "posted": "2027-01-02",
+      "notice_date": "2027-01-01",
+      "dates": [
+        {
+          "label_hi": "सूचना तिथि",
+          "label_en": "Notice date",
+          "value": "1 Jan 2027"
+        },
+        {
+          "label_hi": "रद्द पद",
+          "label_en": "Cancelled posts",
+          "value": "Canteen Attendant (NR10926), Assistant Halwai-cum-Cook"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "hi": "SSC नोटिस बोर्ड",
+            "en": "SSC notice board"
+          },
+          "url": "https://ssc.gov.in/",
+          "official": true
+        }
+      ],
+      "tags": [
+        "ssc",
+        "selection posts",
+        "canteen attendant",
+        "cancellation"
+      ]
+    },
     {
       "id": "ssc-aso-ldce-2025-final-result",
       "slug": "ssc-aso-ldce-2025-final-result",
